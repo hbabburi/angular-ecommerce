@@ -1,4 +1,4 @@
-# ShopEase — Angular E-commerce Demo (No NgRx)
+# ShopEase — Angular E-commerce Demo 
 
 A standalone Angular 18 demo using Angular Signals, services, RxJS, HttpClient, Reactive Forms and Fake Store API.
 
